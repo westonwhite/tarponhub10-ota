@@ -1,0 +1,9 @@
+{
+  "v": "0.5.34-p21",
+  "size": 3628416,
+  "sha256": "883B1A2D13595CCFDB3ECB34E83D84969D36C848AEBBAC4A8A0846A22D77B662",
+  "enc": "aes-256-gcm",
+  "enc_url": "https://raw.githubusercontent.com/westonwhite/tarponhub10-ota/main/firmware.bin.enc",
+  "enc_size": 3628444,
+  "enc_sha256": "C17E1DDC660D73038E4C4B11E96D4DCF0F9D71EA2FE2CA322880D6E078665316"
+}
